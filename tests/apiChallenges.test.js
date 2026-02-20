@@ -155,5 +155,6 @@ test.describe("API challenge", () => {
     expect(response.status()).toBe(404);
     expect(headers).toEqual(expect.objectContaining({ "x-challenger": token }));
     expect(body.errorMessages.length).toBeGreaterThan(0);
+    // api tests for apichallenges.herokuapp.com
   });
 });
